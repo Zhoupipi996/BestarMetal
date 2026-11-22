@@ -435,3 +435,16 @@ textarea{min-height:150px;resize:vertical}
 }
 
 .cf-turnstile{margin:4px 0}
+
+/* kitchen / wet-area product content */
+.irow-more{grid-column:1/-1;margin-top:8px}
+.kgrid,.prodgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.kgrid>div,.prodgrid>div{border-top:3px solid var(--navy);padding-top:14px}
+.kgrid h3,.prodgrid h3{font-size:1.05rem}
+.prodgrid{margin-top:40px}
+.prodgrid .btn{margin-top:.4em}
+.irow-more .btn-row{margin-top:1em}
+.hint{font-size:.85rem;color:var(--muted);margin:.4em 0 0}
+@media (max-width:900px){.kgrid,.prodgrid{grid-template-columns:1fr}}
+html{scroll-padding-top:84px}
+.irow-more .btn-row + p{margin-top:1em}
