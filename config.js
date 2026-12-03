@@ -4,7 +4,7 @@
 const SITE_CONFIG = {
   brandName: "BESTAR METAL",
 
-  companyName: "Shenzhen Bestar Tek Co. Ltd.",
+  companyName: "Bestar Tek Co. Ltd.",
 
   domain: "https://bestarmetal.com",
 
